@@ -1,0 +1,35 @@
+{
+  "name": "@aere/pqc-migration-toolkit",
+  "version": "0.1.0",
+  "description": "Assess and migrate EVM accounts to post-quantum readiness on Aere Network (chain 2800). A PQC-readiness scanner, a migration SDK over Aere's live PQC primitives, and a migration cost simulator. Zero runtime dependencies.",
+  "type": "module",
+  "bin": {
+    "aere-pqc": "./aere-pqc.js",
+    "aere-pqc-scan": "./scan.js",
+    "aere-pqc-simulate": "./simulate.js",
+    "aere-pqc-plan": "./plan.js"
+  },
+  "exports": {
+    "./scanner": "./lib/scanner.js",
+    "./bytecode": "./lib/bytecode.js",
+    "./migrate": "./lib/migrate.js",
+    "./migrator": "./lib/migrator.js",
+    "./abi": "./lib/abi.js",
+    "./readiness": "./lib/readiness.js",
+    "./simulate": "./lib/simulate.js",
+    "./precompiles": "./lib/precompiles.js",
+    "./rpc": "./lib/rpc.js",
+    "./keccak": "./lib/keccak.js"
+  },
+  "scripts": {
+    "test": "node selftest.js",
+    "cli": "node aere-pqc.js",
+    "scan": "node scan.js",
+    "simulate": "node simulate.js",
+    "plan": "node plan.js"
+  },
+  "keywords": ["aere", "post-quantum", "pqc", "falcon", "migration", "evm", "quantum", "ecdsa", "readiness"],
+  "engines": { "node": ">=18" },
+  "homepage": "https://aere.network",
+  "license": "MIT"
+}
