@@ -38,7 +38,12 @@ ok('keccak256("") == c5d2460186f7233c...', empty === '0xc5d2460186f7233c927e7db2
 
 // 2. CREATE2 address re-derivation against the LIVE sample account
 console.log('\n[2] CREATE2 account-address derivation (vs the live on-chain sample)');
-const dep = JSON.parse(readFileSync(join(__dirname, '..', 'contracts', 'deployments', 'pqc-account.json'), 'utf8'));
+// Datele de desfasurare se citesc din PROPRIA fixtura a trusei, nu de undeva din afara pachetului.
+// Pana pe 2026-08-17 se citeau prin `..` din arborele de dezvoltare, deci selftest trecea la noi si
+// CADEA cu ENOENT la orice strain care clona depozitul: exact primul lucru pe care il face cineva
+// care ne verifica. Gasit ruland o clona proaspata ca un strain, nu citind sursa.
+const CALE_DEP = join(__dirname, 'fixtures', 'pqc-account.json');
+const dep = JSON.parse(readFileSync(CALE_DEP, 'utf8'));
 const sampleKey = dep.sampleAccount.falconPubKey;
 const expected = dep.sampleAccount.address;
 const derived = predictPqcAccountAddress({
