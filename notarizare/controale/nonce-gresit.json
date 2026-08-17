@@ -1,0 +1,16 @@
+{
+ "format": "aere-pq-notarization/1",
+ "emis": "2026-08-16",
+ "documentHash": "0xa4884b64ef64fcb40c1e86f0793061d59452651af9bf9547ddb03e4ea4f38313",
+ "registry": "0x465d9E3b476BF98Aa1393079e240Db5D2a9bEA6A",
+ "keyId": 0,
+ "txHash": "0xb659b94976fb0fa03153e659d7df246d3a6f8bb3f6219ceb80bc3b1910fb9ec1",
+ "blockNumber": 9200542,
+ "blockHash": "0xb06db0c81018130672882a751f7eb92c87b953440cbf7d10ef76e21232caff08",
+ "chainId": 2800,
+ "anchorBlock": 13014000,
+ "anchorInterval": 32,
+ "plainHeaderBytes": 634,
+ "cum_se_verifica": "node verifica-certificat.mjs acest-fisier.json --fisier documentul-tau [--rpc nodul-tau]",
+ "nonce": 7
+}
