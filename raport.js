@@ -93,6 +93,9 @@ not-measured lines say why.
 
     ${comanda}
 
+The toolkit is public and installs nothing:
+https://git.aere.network/aere-network/pqc-migration-toolkit
+
 Point \`--rpc\` at a node you run yourself. Nothing here depends on trusting the party that wrote
 this report, and that is the point: an exposure report you cannot re-run is an opinion with a
 logo on it.
