@@ -15,6 +15,6 @@ repositories, so they begin with a repository name, for example
 
 Unresolvable distinct paths in this repository: **3**.
 
-- `aerenew/scripts/deschise/flaguri-verify.cjs`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md
-- `bootnodes.txt`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md
-- `KNOWN-ISSUES.md`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md
+- `aerenew/scripts/deschise/flaguri-verify.cjs`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — the gate that enforces the [VERIFY] rule lives in the internal working tree, not this public repo; its behaviour is described where it is cited.
+- `bootnodes.txt`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — bootnode enodes are published in the aere-node repository's RUN-A-NODE.md, not here.
+- `KNOWN-ISSUES.md`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — an internal working-tree file, not published.
