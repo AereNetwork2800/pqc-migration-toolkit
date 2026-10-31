@@ -37,7 +37,7 @@ Readiness
   GREEN   PQC-capable (uses Aere's live native PQC precompiles 0x0AE1..0x0AE5)
 
 Scope: this classifies ACCOUNT / APPLICATION quantum exposure. It does not, and
-cannot, make Aere consensus post-quantum (chain 2800 seals with secp256k1 QBFT).`);
+cannot, make Aere consensus post-quantum (chain 2800: since block 25,080,000 headers no longer carry ECDSA commit seals and each carries the Falcon-512 seal of its proposer; a commit still carries an ECDSA commit seal).`);
   process.exit(code);
 }
 

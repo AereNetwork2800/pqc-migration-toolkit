@@ -66,7 +66,7 @@ Global
 
 Scope: this classifies and CONSTRUCTS/SIMULATES migration of ACCOUNT/APPLICATION
 quantum exposure. It never signs, deploys, or moves funds, and it does NOT make
-Aere consensus post-quantum (2800 seals with classical secp256k1 QBFT).`);
+Aere consensus post-quantum (2800: since block 25,080,000 headers no longer carry ECDSA commit seals and each carries the Falcon-512 seal of its proposer; a commit still carries an ECDSA commit seal).`);
   process.exit(code);
 }
 
