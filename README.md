@@ -40,7 +40,7 @@ Node built-ins, Node 18+):
 ## The scope boundary (this never moves)
 
 Migrating an account's authentication to a post-quantum scheme changes how that
-account authorizes. It does NOT make Aere consensus post-quantum. Mainnet 2800 sealed block headers with classical secp256k1 QBFT commit seals until block 25,080,000; since then (AIP-22 stage 5) headers no longer carry ECDSA commit seals and each carries the Falcon-512 seal of its proposer, while a commit still carries the ECDSA commit seal of its validator as an additional check, and the on-chain ZK verifiers
+account authorizes. It does NOT make Aere consensus post-quantum. Mainnet 2800 sealed block headers with classical secp256k1 QBFT commit seals until block 25,080,000; since then (AIP-22 stage 5) headers no longer carry ECDSA commit seals and each carries the Falcon-512 seal of its proposer, and since block 31,992,200, under AIP-22 stage E, no consensus message, a commit included, carries an ECDSA signature, and the on-chain ZK verifiers
 (BN254 Groth16) are classical. Nothing in this toolkit claims otherwise, and the
 scanner and simulator both restate the boundary in their output.
 
