@@ -13,8 +13,7 @@ Paths that DO resolve are written relative to a side-by-side checkout of the Aer
 repositories, so they begin with a repository name, for example
 `aere-contracts/contracts/pqc/AereCryptoRegistry.sol`.
 
-Unresolvable distinct paths in this repository: **3**.
+Unresolvable distinct paths in this repository: **2** (3 until 2026-12-24, when `bootnodes.txt` was removed: a file of that name is now published as `aere-node/testnet/bootnodes.txt`).
 
 - `aerenew/scripts/deschise/flaguri-verify.cjs`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — the gate that enforces the [VERIFY] rule lives in the internal working tree, not this public repo; its behaviour is described where it is cited.
-- `bootnodes.txt`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — bootnode enodes are published in the aere-node repository's RUN-A-NODE.md, not here.
 - `KNOWN-ISSUES.md`  cited in: pqc-migration-toolkit/VERIFY-POLICY.md — an internal working-tree file, not published.
