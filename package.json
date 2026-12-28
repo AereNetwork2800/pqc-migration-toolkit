@@ -1,5 +1,5 @@
 {
-  "name": "@aere/pqc-migration-toolkit",
+  "name": "@aerenetwork/pqc-migration-toolkit",
   "version": "0.1.0",
   "description": "Assess and migrate EVM accounts to post-quantum readiness on Aere Network (chain 2800). A PQC-readiness scanner, a migration SDK over Aere's live PQC primitives, and a migration cost simulator. Zero runtime dependencies.",
   "type": "module",

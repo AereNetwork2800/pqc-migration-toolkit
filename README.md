@@ -142,7 +142,7 @@ node aere-pqc.js build-migration --eoa 0xYourEoa --path migrator \
 node aere-pqc.js build-migration --eoa 0xYourEoa --rpc https://rpc.aere.network --json
 ```
 
-Key functions (`import ... from '@aere/pqc-migration-toolkit/migrator'`):
+Key functions (`import ... from '@aerenetwork/pqc-migration-toolkit/migrator'`):
 
 - `predictTargetAddress({ falconPubKey, salt })`: the counterfactual
   `AerePQCAccount` address, pure CREATE2 math, no RPC. Mirrors
